@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel Paramount | Kerala</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Hotel Paramount in Kerala. Call, WhatsApp, view location on Google Maps and send enquiries.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="initSite()">
+
+  <!-- POPUP -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <h2>🎉 Special Offer</h2>
+      <p>10% discount on bookings today</p>
+      <button onclick="closePopup()">Close</button>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Hotel Paramount</h1>
+    <p>Premium Stay • Dining • Hospitality</p>
+    <p id="status"></p>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section">
+    <h2>About Us</h2>
+    <p>
+      Hotel Paramount is a premium hotel located in Kerala providing
+      comfortable rooms, quality food, and excellent service for
+      families, tourists, and business travelers.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section">
+    <h2>Our Services</h2>
+    <ul class="services">
+      <li>🛏️ AC & Non-AC Rooms</li>
+      <li>🍽️ Restaurant</li>
+      <li>📶 Free Wi-Fi</li>
+      <li>🚗 Parking</li>
+      <li>🎉 Event Hall</li>
+      <li>🧳 Room Service</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact">
+    <h2>Contact Us</h2>
+
+    <p><strong>📞 Phone:</strong> +91 7012514843</p>
+    <button onclick="callHotel()">Call Now</button>
+
+    <p><strong>📧 Email:</strong> kevinjcherian13@gmail.com</p>
+
+    <p><strong>📍 Location:</strong> Kochi, Kerala, India</p>
+    <button onclick="openMap()">View on Google Maps</button>
+
+    <br><br>
+    <button onclick="openWhatsApp()">Chat on WhatsApp</button>
+  </section>
+
+  <!-- FORM -->
+  <section class="section">
+    <h2>Send Enquiry</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="tel" placeholder="Your Phone" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- VISITORS -->
+  <section class="section">
+    <h2>Visitors</h2>
+    <p>Total Visitors: <span id="visitorCount">0</span></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Hotel Paramount</p>
+    <p><strong>Created by Kevin</strong></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
